@@ -50,7 +50,7 @@ class ErrorDetail(BaseModel):
 
 skincare_data = {
     'acne': {
-        'description': 'Acne-Prone Skin — Needs oil control, pore cleansing & anti-bacterial care',
+        'description': 'Acne-Prone Skin - Needs oil control, pore cleansing & anti-bacterial care',
         'morning': [
             {
                 'step': 1, 'name': 'Cleanser',
@@ -104,7 +104,7 @@ skincare_data = {
             },
         ],
         'dos': [
-            'Wash your face twice a day — not more',
+            'Wash your face twice a day - not more',
             'Always use non-comedogenic products',
             'Change your pillowcase every 2-3 days',
             'Apply spot treatment only on affected areas',
@@ -115,12 +115,12 @@ skincare_data = {
             'Avoid touching your face frequently',
             'Do not skip moisturizer thinking it causes acne',
             'Avoid heavy, oily, or cream-based products',
-            'Do not over-exfoliate — max 1-2 times a week',
+            'Do not over-exfoliate - max 1-2 times a week',
         ],
     },
 
     'dry': {
-        'description': 'Dry Skin — Needs deep hydration, moisture lock & gentle care',
+        'description': 'Dry Skin - Needs deep hydration, moisture lock & gentle care',
         'morning': [
             {
                 'step': 1, 'name': 'Cleanser',
@@ -174,23 +174,23 @@ skincare_data = {
             },
         ],
         'dos': [
-            'Use lukewarm water — never hot water on face',
+            'Use lukewarm water - never hot water on face',
             'Apply moisturizer immediately after washing face',
             'Use a humidifier in your room if possible',
-            'Layer products — serum first, then moisturizer',
+            'Layer products - serum first, then moisturizer',
             'Drink enough water throughout the day',
         ],
         'donts': [
-            'Do not use foaming or gel cleansers — they strip moisture',
+            'Do not use foaming or gel cleansers - they strip moisture',
             'Avoid alcohol-based toners and products',
             'Do not skip moisturizer at any time of day',
-            'Avoid long hot showers — they dry out skin',
+            'Avoid long hot showers - they dry out skin',
             'Do not use harsh scrubs or physical exfoliants',
         ],
     },
 
     'normal': {
-        'description': 'Normal Skin — Balanced care for maintenance, protection & natural glow',
+        'description': 'Normal Skin - Balanced care for maintenance, protection & natural glow',
         'morning': [
             {
                 'step': 1, 'name': 'Cleanser',
@@ -254,7 +254,7 @@ skincare_data = {
             'Do not skip sunscreen thinking skin is normal',
             'Avoid switching products too frequently',
             'Do not sleep with makeup on',
-            'Avoid over-washing face — twice a day is enough',
+            'Avoid over-washing face - twice a day is enough',
             'Do not ignore early signs of dryness or oiliness',
         ],
     },

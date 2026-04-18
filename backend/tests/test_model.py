@@ -6,7 +6,7 @@ from app.model import get_model, predict
 
 def _skip_if_no_model():
     if get_model() is None:
-        pytest.skip("Model file not present — skipping model tests")
+        pytest.skip("Model file not present - skipping model tests")
 
 
 def test_model_loads():

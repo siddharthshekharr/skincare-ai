@@ -95,7 +95,7 @@ export default function HomePage() {
         </h1>
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-6">
           Upload a photo of your skin and get an AI-powered diagnosis with a personalized
-          skincare routine — complete with product recommendations.
+          skincare routine, complete with product recommendations.
         </p>
         <Button
           size="lg"
