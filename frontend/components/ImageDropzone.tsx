@@ -71,7 +71,6 @@ export default function ImageDropzone({
         video: { facingMode: "user", width: { ideal: 1280 }, height: { ideal: 720 } },
       });
       setStream(mediaStream);
-      if (videoRef.current) videoRef.current.srcObject = mediaStream;
     } catch {
       setError("Camera access denied. Please allow camera permissions.");
     }
@@ -83,6 +82,13 @@ export default function ImageDropzone({
       setStream(null);
     }
   };
+
+  // Attach stream to video element after render
+  useEffect(() => {
+    if (stream && videoRef.current) {
+      videoRef.current.srcObject = stream;
+    }
+  }, [stream]);
 
   const capturePhoto = () => {
     const video = videoRef.current;
